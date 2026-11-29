@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f8f6">
+    <title>Cognitive Games Demo</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">Cognitive gaming demo</p>
+        <h1>Choose a game</h1>
+        <p class="intro">
+          Take your time. You can stop at any point. These activities are for
+          engagement and are not medical tests.
+        </p>
+      </header>
+
+      <section class="setup card" aria-labelledby="setup-title">
+        <h2 id="setup-title">Game settings</h2>
+        <div class="settings-grid">
+          <label>
+            Game
+            <select id="game-select"></select>
+          </label>
+          <label>
+            Difficulty
+            <select id="difficulty-select">
+              <option value="1">1 - easiest</option>
+              <option value="2">2</option>
+              <option value="3">3</option>
+              <option value="4">4</option>
+              <option value="5">5 - most items</option>
+            </select>
+          </label>
+          <label>
+            Demo patient ID
+            <input id="patient-id" value="pat_demo_001" autocomplete="off">
+          </label>
+        </div>
+        <p class="note">
+          The sample ID is for local testing only. Use the authenticated
+          patient ID when integrating with the backend.
+        </p>
+        <div class="toolbar">
+          <button id="start-button" class="button button-primary">Start game</button>
+          <button id="stop-button" class="button button-secondary" disabled>Finish early</button>
+          <button id="download-button" class="button button-secondary" disabled>
+            Download latest result JSON
+          </button>
+        </div>
+      </section>
+
+      <section class="play-area card" aria-labelledby="play-title">
+        <h2 id="play-title">Game</h2>
+        <div id="game-content">
+          <p>Select a game and press “Start game” when you are ready.</p>
+        </div>
+        <p id="game-status" class="status" role="status" aria-live="polite"></p>
+      </section>
+
+      <footer>
+        <p>
+          The object game uses fixed demo illustrations. It does not call the
+          CNN model. Game results are activity summaries, not clinical
+          assessments.
+        </p>
+      </footer>
+    </main>
+    <script type="module" src="demo.js"></script>
+  </body>
+</html>

@@ -1,0 +1,14 @@
+{
+  "patient_id": "pat_demo_001",
+  "game_id": "object_recognition",
+  "difficulty_level": 1,
+  "score": 100,
+  "attempts": 3,
+  "completion_time_seconds": 5.24,
+  "status": "completed",
+  "game_data": {
+    "correct_answers": 3,
+    "total_questions": 3,
+    "question_source": "fixed_demo_labels"
+  }
+}

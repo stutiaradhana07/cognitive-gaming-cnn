@@ -1,0 +1,13 @@
+{
+  "patient_id": "pat_demo_001",
+  "game_id": "sequence_memory",
+  "difficulty_level": 1,
+  "score": 0,
+  "attempts": 3,
+  "completion_time_seconds": 7.185,
+  "status": "completed",
+  "game_data": {
+    "sequence_length": 3,
+    "correct_positions": 0
+  }
+}

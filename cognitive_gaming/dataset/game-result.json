@@ -1,0 +1,13 @@
+{
+  "patient_id": "pat_demo_001",
+  "game_id": "memory_match",
+  "difficulty_level": 1,
+  "score": 50,
+  "attempts": 6,
+  "completion_time_seconds": 31.303,
+  "status": "completed",
+  "game_data": {
+    "total_pairs": 3,
+    "matched_pairs": 3
+  }
+}
